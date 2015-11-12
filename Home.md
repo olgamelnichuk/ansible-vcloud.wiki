@@ -6,7 +6,7 @@ Components ready for installation with ansible scripts:
 * Local DNS - local name server
 * LDAP - user's account database
 * NFS - in-cloud data sharing solution
-* [Docker] (https://www.docker.com/) Cluster - to run analysis pipelines
+* [Docker] (https://www.docker.com/) Cluster - solution to run dockerized analysis pipelines
 * [Docker Registry] (https://docs.docker.com/registry/) - private docker registry server
 * [MediaWiki] (https://www.mediawiki.org/wiki/MediaWiki) - user's wiki pages
 * Playground VM - user's playground VM
