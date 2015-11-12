@@ -1,8 +1,8 @@
-**Ansible-vcloud** is a set of [ansible](http://docs.ansible.com/) scripts for installation and administration of "Multi-omics Research Environment" on a cloud platform.
+**Ansible-vcloud** is a set of [ansible](http://docs.ansible.com/) scripts for automated installation and administration of "Multi-omics Research Environment" on a cloud platform.
 
 ![Components of Multi-omics Research Environment ](https://github.com/olgamelnichuk/ansible-vcloud/blob/master/images/MORE_components.png)
 
-Components ready for installation through ansible scripts:
+Components ready for installation with ansible scripts:
 * Local DNS - local name server
 * LDAP - user's account database
 * NFS - in-cloud data sharing solution
