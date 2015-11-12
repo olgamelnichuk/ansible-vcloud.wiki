@@ -1,4 +1,4 @@
-**Ansible-vcloud** is a set of [ansible](http://docs.ansible.com/) scripts for automated installation and administration of "Multi-omics Research Environment" on a cloud platform.
+**Ansible-vcloud** is a set of [ansible](http://docs.ansible.com/) playbooks for automated installation and administration of "Multi-omics Research Environment" on a cloud platform.
 
 ![Components of Multi-omics Research Environment ](https://github.com/olgamelnichuk/ansible-vcloud/blob/master/images/MORE_components.png)
 
