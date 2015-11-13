@@ -19,7 +19,10 @@ NFS - in-cloud data sharing solution|`$ ansible-playbook -c ssh -i hosts nfs.yml
 [Docker Registry] (https://docs.docker.com/registry/) - private docker registry server|`$ ansible-playbook -c ssh -i hosts docker_registry.yml -e@./my/project_vars.yml`
 [MediaWiki] (https://www.mediawiki.org/wiki/MediaWiki) - user's wiki pages|`$ ansible-playbook -c ssh -i hosts mediawiki.yml -e@./my/project_vars.yml`
 Playground VM - user's playground VM|`$ ansible-playbook -c ssh -i hosts playground_vm.yml -e@./my/project_vars.yml`
-[iRODS] (http://irods.org/) - data sharing solution| See description - installation of iRODS consists of three components and three appropriate playbooks
+[iRODS] (http://irods.org/) - data sharing solution|
+iRODS-iCAT|`$ ansible-playbook -c ssh -i hosts irods.yml -e@./my/emif_vars.yml --tags irods_icat`
+iRODS DB|`$ ansible-playbook -c ssh -i hosts irods.yml -e@./my/emif_vars.yml --tags irods_db`
+iRODS pull all together|`$ ansible-playbook -i hosts irods.yml -e@./my/emif_vars.yml --tags irods_resctree`
 
 ### Inventory file
 Inventory file contains IP addresses of VMs and component assignments.
