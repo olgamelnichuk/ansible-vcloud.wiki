@@ -23,7 +23,7 @@ Playground VM - user's playground VM|`$ ansible-playbook -c ssh -i hosts playgro
 iRODS-iCAT|`$ ansible-playbook -c ssh -i hosts irods.yml -e@./my/emif_vars.yml --tags irods_icat`
 iRODS DB|`$ ansible-playbook -c ssh -i hosts irods.yml -e@./my/emif_vars.yml --tags irods_db`
 iRODS pull all together|`$ ansible-playbook -c ssh -i hosts irods.yml -e@./my/emif_vars.yml --tags irods_resctree`
-tranSMART|`$ ansible-playbook -c ssh -i hosts transmart.yml -e@./my/emif_vars.yml --tags transmart_source`
+tranSMART|`$ ansible-playbook -c ssh -i hosts transmart.yml -e@./my/emif_vars.yml`
 
 ### Inventory file
 Inventory file contains IP addresses of VMs and component assignments.
