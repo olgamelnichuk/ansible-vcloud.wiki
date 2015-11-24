@@ -20,10 +20,10 @@ NFS - in-cloud data sharing solution|`$ ansible-playbook -c ssh -i hosts nfs.yml
 [MediaWiki] (https://www.mediawiki.org/wiki/MediaWiki) - user's wiki pages|`$ ansible-playbook -c ssh -i hosts mediawiki.yml -e@./my/project_vars.yml`
 Playground VM - user's playground VM|`$ ansible-playbook -c ssh -i hosts playground_vm.yml -e@./my/project_vars.yml`
 [iRODS] (http://irods.org/) - data sharing solution|
-iRODS-iCAT|`$ ansible-playbook -c ssh -i hosts irods.yml -e@./my/emif_vars.yml --tags irods_icat`
-iRODS DB|`$ ansible-playbook -c ssh -i hosts irods.yml -e@./my/emif_vars.yml --tags irods_db`
-iRODS pull all together|`$ ansible-playbook -c ssh -i hosts irods.yml -e@./my/emif_vars.yml --tags irods_resctree`
-tranSMART|`$ ansible-playbook -c ssh -i hosts transmart.yml -e@./my/emif_vars.yml`
+iRODS-iCAT|`$ ansible-playbook -c ssh -i hosts irods.yml -e@./my/project_vars.yml --tags irods_icat`
+iRODS DB|`$ ansible-playbook -c ssh -i hosts irods.yml -e@./my/project_vars.yml --tags irods_db`
+iRODS pull all together|`$ ansible-playbook -c ssh -i hosts irods.yml -e@./my/project_vars.yml --tags irods_resctree`
+tranSMART|`$ ansible-playbook -c ssh -i hosts transmart.yml -e@./my/project_vars.yml`
 
 ### Inventory file
 Inventory file contains IP addresses of VMs and component assignments.
