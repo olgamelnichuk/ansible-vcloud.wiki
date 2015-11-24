@@ -8,7 +8,7 @@ Before you start running ansible playbooks be sure:
  * you have up-to-date [config file] (https://github.com/olgamelnichuk/ansible-vcloud/wiki/Home/#configuration-file)
  * you have [ssh keys] (https://github.com/olgamelnichuk/ansible-vcloud/wiki/Home/#ssh-keys) installed to access required VMs
 
-Components that ready for installation with ansible playbooks:
+Components ready for installation with ansible playbooks:
 
 Component | Ansible playbook 
 ---|------
